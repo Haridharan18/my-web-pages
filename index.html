@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CI/CD Demo — Jk</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="/">CI/CD Demo</a></h1>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <h2>Welcome to the CI/CD Demo Website</h2>
+      <p>This site is automatically deployed using GitHub → Cloud Build → Google Cloud Storage → Apache.</p>
+      <p class="note">Last deployed: <span id="build-time">—</span></p>
+      <a class="btn" href="about.html">Learn more</a>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>Automatic Deploys</h3>
+        <p>Push to GitHub & Cloud Build will sync the site files to the bucket.</p>
+      </article>
+      <article class="card">
+        <h3>Simple & Lightweight</h3>
+        <p>Static HTML, CSS and a tiny JS file — ideal for demos and labs.</p>
+      </article>
+      <article class="card">
+        <h3>Apache Ready</h3>
+        <p>The files can be synced from GCS to an Apache server directory (e.g., /var/www/html).</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> CI/CD Demo — made by Jk</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
